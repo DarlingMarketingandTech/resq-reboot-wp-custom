@@ -1,0 +1,36 @@
+﻿# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep Cursor rules tracked, but ignore volatile Cursor workspace files if added later
+.cursor/index/
+.cursor/cache/
+
+# WordPress runtime files
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/backups/
+wp-content/debug.log
+
+# LocalWP / environment files
+Local Sites/
+*.sql
+*.sqlite
+*.zip
+
+# Dependencies/build output if added later
+node_modules/
+vendor/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,27 @@
+﻿---
+description: ResQ Reboot WordPress build rules
+alwaysApply: true
+---
+
+Only edit files inside:
+
+- wp-content/themes/
+- wp-content/plugins/
+
+Do not edit WordPress core.
+
+Do not commit uploads, database exports, cache files, backups, or secrets.
+
+Business logic belongs in the ResQ Core plugin.
+
+Frontend display belongs in the ResQ theme.
+
+All ResQ product meta keys must begin with _resq_.
+
+Do not hard-code product IDs unless explicitly requested.
+
+Do not add external dependencies without approval.
+
+After PHP edits, run php -l on changed PHP files.
+
+Keep WooCommerce product data import/export friendly.
