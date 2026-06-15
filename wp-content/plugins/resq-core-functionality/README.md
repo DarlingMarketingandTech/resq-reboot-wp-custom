@@ -83,3 +83,11 @@ For variable products, the parent row should use `Type = variable`, and variatio
 ## Version
 
 1.1.0
+
+
+## v1.2.0 - Import / Export Bridge
+
+- Registers ResQ product and variation meta fields as WooCommerce CSV export columns.
+- Adds predictable importer mapping options for `Meta: _resq_*` columns.
+- Sanitizes imported ResQ checkbox, number, URL, textarea, and ID-list values.
+- Adds WooCommerce → ResQ Import / Export reference screen listing supported CSV headers.
