@@ -1,0 +1,49 @@
+.resq-account-panel {
+    margin-block: 0 1.5rem;
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid #cbdad0;
+    border-radius: 1rem;
+    background: #edf5ee;
+    color: #173f33;
+}
+
+.resq-account-panel h2,
+.resq-account-panel h3 {
+    color: inherit;
+    margin-top: 0;
+}
+
+.resq-account-panel p:last-child {
+    margin-bottom: 0;
+}
+
+.resq-account-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr));
+    gap: .75rem;
+}
+
+.resq-account-links a {
+    display: grid;
+    gap: .25rem;
+    padding: 1rem;
+    border: 1px solid #cbdad0;
+    border-radius: .75rem;
+    background: #fff;
+    color: #173f33;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.resq-account-links a:hover strong {
+    text-decoration: underline;
+}
+
+.resq-account-links a:focus-visible {
+    outline: 3px solid #915016;
+    outline-offset: 3px;
+}
+
+.resq-account-links + h3 {
+    margin-top: 1.5rem;
+}
