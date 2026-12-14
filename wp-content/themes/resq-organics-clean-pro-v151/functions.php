@@ -197,3 +197,4 @@ require RESQ_CLEAN_PRO_DIR . '/inc/template-tags.php';
 require RESQ_CLEAN_PRO_DIR . '/inc/mega-menu.php';
 require RESQ_CLEAN_PRO_DIR . '/inc/woocommerce-hooks.php';
 require RESQ_CLEAN_PRO_DIR . '/inc/customizer.php';
+require RESQ_CLEAN_PRO_DIR . '/inc/account.php';
